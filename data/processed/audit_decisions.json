@@ -38,14 +38,18 @@
   "preprocessing_policy": "Fit learned preprocessing within training folds only.",
   "test_policy": "Before final evaluation, use the test file only for schema and exact-overlap checks. Do not use it for EDA, feature selection, tuning or threshold selection.",
   "limitations": [
-    "Observation dates, prediction cut-off and feature timing are not documented.",
-    "Availability of predictors before churn is not verified.",
-    "Customer service calls may include cancellation-related contacts.",
-    "No customer identifier; overlap was checked only for exact records and identical predictor profiles.",
-    "Results describe discrimination of recorded churn labels, not prospective performance or causal effects."
+    "Observation dates, prediction cut-off, prediction horizon and feature timing are not documented.",
+    "Availability of predictors at the intended prediction cut-off is not verified.",
+    "Customer service calls may include cancellation-related contacts; this is a potential risk, not confirmed leakage.",
+    "Removing Customer service calls does not establish that the remaining predictors were available before prediction.",
+    "Without observation dates or documented chronological ordering, temporal changes and observation/outcome-window overlap cannot be assessed, and time-respecting validation cannot be constructed.",
+    "Customer, household and shared-account identifiers are unavailable. Overlap checks cover only exact records and identical predictor profiles.",
+    "Repeated customers with different values or related customers across partitions cannot be ruled out. Group independence cannot be verified, so validation estimates may be optimistic if such dependencies exist.",
+    "Results describe discrimination of recorded churn labels. They do not establish prospective performance or the causal effect of retention contact."
   ],
   "open_questions_for_eda": [
-    "Handling of State (51 categories; high cardinality).",
-    "Relationship between Voice mail plan and Number vmail messages."
+    "Handling of State: 51 categories; examine category frequencies and the implications for encoding.",
+    "Relationship between Voice mail plan and Number vmail messages.",
+    "Consistency and interpretation of State and Area code."
   ]
 }
