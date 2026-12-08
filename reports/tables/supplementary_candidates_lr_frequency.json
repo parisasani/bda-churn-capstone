@@ -1,0 +1,86 @@
+[
+  {
+    "model": "logistic_regression",
+    "state_handling": "frequency",
+    "voicemail_features": "both",
+    "class_weight": null,
+    "C": 0.01
+  },
+  {
+    "model": "logistic_regression",
+    "state_handling": "frequency",
+    "voicemail_features": "both",
+    "class_weight": null,
+    "C": 0.1
+  },
+  {
+    "model": "logistic_regression",
+    "state_handling": "frequency",
+    "voicemail_features": "both",
+    "class_weight": null,
+    "C": 1.0
+  },
+  {
+    "model": "logistic_regression",
+    "state_handling": "frequency",
+    "voicemail_features": "both",
+    "class_weight": null,
+    "C": 10.0
+  },
+  {
+    "model": "logistic_regression",
+    "state_handling": "frequency",
+    "voicemail_features": "plan_only",
+    "class_weight": null,
+    "C": 0.01
+  },
+  {
+    "model": "logistic_regression",
+    "state_handling": "frequency",
+    "voicemail_features": "plan_only",
+    "class_weight": null,
+    "C": 0.1
+  },
+  {
+    "model": "logistic_regression",
+    "state_handling": "frequency",
+    "voicemail_features": "plan_only",
+    "class_weight": null,
+    "C": 1.0
+  },
+  {
+    "model": "logistic_regression",
+    "state_handling": "frequency",
+    "voicemail_features": "plan_only",
+    "class_weight": null,
+    "C": 10.0
+  },
+  {
+    "model": "logistic_regression",
+    "state_handling": "frequency",
+    "voicemail_features": "messages_only",
+    "class_weight": null,
+    "C": 0.01
+  },
+  {
+    "model": "logistic_regression",
+    "state_handling": "frequency",
+    "voicemail_features": "messages_only",
+    "class_weight": null,
+    "C": 0.1
+  },
+  {
+    "model": "logistic_regression",
+    "state_handling": "frequency",
+    "voicemail_features": "messages_only",
+    "class_weight": null,
+    "C": 1.0
+  },
+  {
+    "model": "logistic_regression",
+    "state_handling": "frequency",
+    "voicemail_features": "messages_only",
+    "class_weight": null,
+    "C": 10.0
+  }
+]

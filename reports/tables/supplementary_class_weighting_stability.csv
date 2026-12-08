@@ -1,0 +1,5 @@
+approach,model,folds_checked,folds_changed_settings
+RF weights: balanced required,random_forest,5,5
+RF weights: expanded choice,random_forest,5,1
+LR weights: balanced required,logistic_regression,5,5
+LR weights: expanded choice,logistic_regression,5,1

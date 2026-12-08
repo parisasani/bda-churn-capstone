@@ -1,0 +1,5 @@
+approach,model,folds_checked,folds_changed_settings
+RF State: frequency required,random_forest,5,5
+RF State: expanded choice,random_forest,5,1
+LR State: frequency required,logistic_regression,5,5
+LR State: expanded choice,logistic_regression,5,0

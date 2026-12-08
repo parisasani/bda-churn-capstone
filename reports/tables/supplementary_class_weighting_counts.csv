@@ -1,0 +1,9 @@
+approach,class_weight,outer_folds
+RF reference,unweighted,5
+LR reference,unweighted,5
+RF weights: balanced required,balanced,5
+RF weights: expanded choice,unweighted,4
+RF weights: expanded choice,balanced,1
+LR weights: balanced required,balanced,5
+LR weights: expanded choice,balanced,1
+LR weights: expanded choice,unweighted,4

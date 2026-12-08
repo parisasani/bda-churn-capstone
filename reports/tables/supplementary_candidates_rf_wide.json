@@ -1,0 +1,722 @@
+[
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "both",
+    "class_weight": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 1
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "both",
+    "class_weight": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 5
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "both",
+    "class_weight": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 20
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "plan_only",
+    "class_weight": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 1
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "plan_only",
+    "class_weight": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 5
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "plan_only",
+    "class_weight": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 20
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "messages_only",
+    "class_weight": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 1
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "messages_only",
+    "class_weight": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 5
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "messages_only",
+    "class_weight": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 20
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "both",
+    "class_weight": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 1
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "both",
+    "class_weight": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 5
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "both",
+    "class_weight": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 20
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "plan_only",
+    "class_weight": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 1
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "plan_only",
+    "class_weight": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 5
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "plan_only",
+    "class_weight": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 20
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "messages_only",
+    "class_weight": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 1
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "messages_only",
+    "class_weight": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 5
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "messages_only",
+    "class_weight": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 20
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "both",
+    "class_weight": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 2
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "both",
+    "class_weight": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 10
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "both",
+    "class_weight": null,
+    "max_features": 0.3,
+    "min_samples_leaf": 1
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "both",
+    "class_weight": null,
+    "max_features": 0.3,
+    "min_samples_leaf": 2
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "both",
+    "class_weight": null,
+    "max_features": 0.3,
+    "min_samples_leaf": 5
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "both",
+    "class_weight": null,
+    "max_features": 0.3,
+    "min_samples_leaf": 10
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "both",
+    "class_weight": null,
+    "max_features": 0.3,
+    "min_samples_leaf": 20
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "both",
+    "class_weight": null,
+    "max_features": 0.6,
+    "min_samples_leaf": 1
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "both",
+    "class_weight": null,
+    "max_features": 0.6,
+    "min_samples_leaf": 2
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "both",
+    "class_weight": null,
+    "max_features": 0.6,
+    "min_samples_leaf": 5
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "both",
+    "class_weight": null,
+    "max_features": 0.6,
+    "min_samples_leaf": 10
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "both",
+    "class_weight": null,
+    "max_features": 0.6,
+    "min_samples_leaf": 20
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "plan_only",
+    "class_weight": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 2
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "plan_only",
+    "class_weight": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 10
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "plan_only",
+    "class_weight": null,
+    "max_features": 0.3,
+    "min_samples_leaf": 1
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "plan_only",
+    "class_weight": null,
+    "max_features": 0.3,
+    "min_samples_leaf": 2
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "plan_only",
+    "class_weight": null,
+    "max_features": 0.3,
+    "min_samples_leaf": 5
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "plan_only",
+    "class_weight": null,
+    "max_features": 0.3,
+    "min_samples_leaf": 10
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "plan_only",
+    "class_weight": null,
+    "max_features": 0.3,
+    "min_samples_leaf": 20
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "plan_only",
+    "class_weight": null,
+    "max_features": 0.6,
+    "min_samples_leaf": 1
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "plan_only",
+    "class_weight": null,
+    "max_features": 0.6,
+    "min_samples_leaf": 2
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "plan_only",
+    "class_weight": null,
+    "max_features": 0.6,
+    "min_samples_leaf": 5
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "plan_only",
+    "class_weight": null,
+    "max_features": 0.6,
+    "min_samples_leaf": 10
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "plan_only",
+    "class_weight": null,
+    "max_features": 0.6,
+    "min_samples_leaf": 20
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "messages_only",
+    "class_weight": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 2
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "messages_only",
+    "class_weight": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 10
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "messages_only",
+    "class_weight": null,
+    "max_features": 0.3,
+    "min_samples_leaf": 1
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "messages_only",
+    "class_weight": null,
+    "max_features": 0.3,
+    "min_samples_leaf": 2
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "messages_only",
+    "class_weight": null,
+    "max_features": 0.3,
+    "min_samples_leaf": 5
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "messages_only",
+    "class_weight": null,
+    "max_features": 0.3,
+    "min_samples_leaf": 10
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "messages_only",
+    "class_weight": null,
+    "max_features": 0.3,
+    "min_samples_leaf": 20
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "messages_only",
+    "class_weight": null,
+    "max_features": 0.6,
+    "min_samples_leaf": 1
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "messages_only",
+    "class_weight": null,
+    "max_features": 0.6,
+    "min_samples_leaf": 2
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "messages_only",
+    "class_weight": null,
+    "max_features": 0.6,
+    "min_samples_leaf": 5
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "messages_only",
+    "class_weight": null,
+    "max_features": 0.6,
+    "min_samples_leaf": 10
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "one_hot_regularised",
+    "voicemail_features": "messages_only",
+    "class_weight": null,
+    "max_features": 0.6,
+    "min_samples_leaf": 20
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "both",
+    "class_weight": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 2
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "both",
+    "class_weight": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 10
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "both",
+    "class_weight": null,
+    "max_features": 0.3,
+    "min_samples_leaf": 1
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "both",
+    "class_weight": null,
+    "max_features": 0.3,
+    "min_samples_leaf": 2
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "both",
+    "class_weight": null,
+    "max_features": 0.3,
+    "min_samples_leaf": 5
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "both",
+    "class_weight": null,
+    "max_features": 0.3,
+    "min_samples_leaf": 10
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "both",
+    "class_weight": null,
+    "max_features": 0.3,
+    "min_samples_leaf": 20
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "both",
+    "class_weight": null,
+    "max_features": 0.6,
+    "min_samples_leaf": 1
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "both",
+    "class_weight": null,
+    "max_features": 0.6,
+    "min_samples_leaf": 2
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "both",
+    "class_weight": null,
+    "max_features": 0.6,
+    "min_samples_leaf": 5
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "both",
+    "class_weight": null,
+    "max_features": 0.6,
+    "min_samples_leaf": 10
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "both",
+    "class_weight": null,
+    "max_features": 0.6,
+    "min_samples_leaf": 20
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "plan_only",
+    "class_weight": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 2
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "plan_only",
+    "class_weight": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 10
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "plan_only",
+    "class_weight": null,
+    "max_features": 0.3,
+    "min_samples_leaf": 1
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "plan_only",
+    "class_weight": null,
+    "max_features": 0.3,
+    "min_samples_leaf": 2
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "plan_only",
+    "class_weight": null,
+    "max_features": 0.3,
+    "min_samples_leaf": 5
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "plan_only",
+    "class_weight": null,
+    "max_features": 0.3,
+    "min_samples_leaf": 10
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "plan_only",
+    "class_weight": null,
+    "max_features": 0.3,
+    "min_samples_leaf": 20
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "plan_only",
+    "class_weight": null,
+    "max_features": 0.6,
+    "min_samples_leaf": 1
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "plan_only",
+    "class_weight": null,
+    "max_features": 0.6,
+    "min_samples_leaf": 2
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "plan_only",
+    "class_weight": null,
+    "max_features": 0.6,
+    "min_samples_leaf": 5
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "plan_only",
+    "class_weight": null,
+    "max_features": 0.6,
+    "min_samples_leaf": 10
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "plan_only",
+    "class_weight": null,
+    "max_features": 0.6,
+    "min_samples_leaf": 20
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "messages_only",
+    "class_weight": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 2
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "messages_only",
+    "class_weight": null,
+    "max_features": "sqrt",
+    "min_samples_leaf": 10
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "messages_only",
+    "class_weight": null,
+    "max_features": 0.3,
+    "min_samples_leaf": 1
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "messages_only",
+    "class_weight": null,
+    "max_features": 0.3,
+    "min_samples_leaf": 2
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "messages_only",
+    "class_weight": null,
+    "max_features": 0.3,
+    "min_samples_leaf": 5
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "messages_only",
+    "class_weight": null,
+    "max_features": 0.3,
+    "min_samples_leaf": 10
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "messages_only",
+    "class_weight": null,
+    "max_features": 0.3,
+    "min_samples_leaf": 20
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "messages_only",
+    "class_weight": null,
+    "max_features": 0.6,
+    "min_samples_leaf": 1
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "messages_only",
+    "class_weight": null,
+    "max_features": 0.6,
+    "min_samples_leaf": 2
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "messages_only",
+    "class_weight": null,
+    "max_features": 0.6,
+    "min_samples_leaf": 5
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "messages_only",
+    "class_weight": null,
+    "max_features": 0.6,
+    "min_samples_leaf": 10
+  },
+  {
+    "model": "random_forest",
+    "state_handling": "exclude",
+    "voicemail_features": "messages_only",
+    "class_weight": null,
+    "max_features": 0.6,
+    "min_samples_leaf": 20
+  }
+]

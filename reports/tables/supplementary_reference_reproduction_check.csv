@@ -1,0 +1,7 @@
+model,metric,max_absolute_difference,matches_within_tolerance
+RF,recall,0.0,True
+RF,average_precision,0.0,True
+RF,roc_auc,1.1102230246251565e-16,True
+LR,recall,5.551115123125783e-17,True
+LR,average_precision,5.551115123125783e-17,True
+LR,roc_auc,0.0,True

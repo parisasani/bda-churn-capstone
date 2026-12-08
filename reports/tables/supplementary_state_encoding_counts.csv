@@ -1,0 +1,10 @@
+approach,state_handling,outer_folds
+RF reference,exclude,5
+LR reference,exclude,3
+LR reference,one_hot_regularised,2
+RF State: frequency required,frequency,5
+RF State: expanded choice,exclude,4
+RF State: expanded choice,frequency,1
+LR State: frequency required,frequency,5
+LR State: expanded choice,exclude,3
+LR State: expanded choice,one_hot_regularised,2

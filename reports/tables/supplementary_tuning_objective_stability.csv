@@ -1,0 +1,13 @@
+approach,model,objective,folds_checked,folds_same_settings,folds_changed_settings
+RF reference,random_forest,equal_recall,5,5,0
+LR reference,logistic_regression,equal_recall,5,5,0
+RF objective: 75% / 25%,random_forest,emphasis_10,5,4,1
+RF objective: 25% / 75%,random_forest,emphasis_20,5,5,0
+RF objective: Recall@10% only,random_forest,recall_10_only,5,3,2
+RF objective: Recall@20% only,random_forest,recall_20_only,5,3,2
+RF objective: Average Precision,random_forest,average_precision,5,3,2
+LR objective: 75% / 25%,logistic_regression,emphasis_10,5,5,0
+LR objective: 25% / 75%,logistic_regression,emphasis_20,5,3,2
+LR objective: Recall@10% only,logistic_regression,recall_10_only,5,1,4
+LR objective: Recall@20% only,logistic_regression,recall_20_only,5,0,5
+LR objective: Average Precision,logistic_regression,average_precision,5,1,4
